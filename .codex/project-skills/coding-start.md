@@ -19,7 +19,7 @@
 - `.codex/artifacts/task-board.md`
 
 ## 해야 할 일
-1. 구현 범위를 문서와 계획 파일에서 다시 확인한다.
+1. 구현 범위를 문서와 계획 파일에서 다시 확인한다. 계획 파일이 placeholder 상태라면 먼저 `plan start` 흐름을 수행한다.
 2. 진행할 작업을 `.codex/artifacts/task-board.md`의 ready, in progress, blocked, done 중 적절한 곳에 갱신한다.
 3. 코드를 구현하고 필요한 테스트를 추가한다.
 4. 저장소에 실제로 존재하는 검증 명령만 실행한다.

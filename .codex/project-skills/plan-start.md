@@ -15,7 +15,7 @@
 ## 입력
 - `requirements/input.txt`
 - `AGENTS.md`
-- 필요 시 `.agents/templates/` 아래 문서 템플릿
+- 필요 시 `.codex/templates/` 아래 문서 템플릿
 
 ## 해야 할 일
 1. 원본 요구사항에서 목표, 사용자, 제약, 미해결 가정을 분리한다.
