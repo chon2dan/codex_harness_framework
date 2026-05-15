@@ -25,6 +25,14 @@
 ## Risks
 - [주요 리스크와 완화책]
 
+## Iterative Review
+- **Personas:** Planner, Builder, Reviewer
+- **Satisfaction Criteria:** 요구사항 충족, 범위 명확성, 구현 가능성, 리스크 식별, 검증 가능성, 작업 분해 명확성
+- **Rounds:** [최소 5회, 최대 10회]
+- **Passed Criteria At:** [기준을 통과한 라운드 또는 10회차 미통과]
+- **Findings:** [라운드별 발견한 누락, 충돌, 리스크]
+- **Changes:** [반영한 변경과 반영하지 않은 이유]
+
 ## Verification
 - **Automated:** [실행 가능한 테스트, 빌드, 린트]
 - **Manual:** [수동 확인 항목]
