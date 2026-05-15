@@ -1,0 +1,46 @@
+{
+  "harnessVersion": "1.0.0",
+  "platform": "codex-app",
+  "description": "Reusable planning-and-build harness for Codex app projects.",
+  "inputs": {
+    "requirements": "requirements/input.txt"
+  },
+  "templates": {
+    "prd": ".agents/templates/PRD_TEMPLATE.md",
+    "architecture": ".agents/templates/ARCHITECTURE_TEMPLATE.md",
+    "adr": ".agents/templates/ADR_TEMPLATE.md",
+    "uiGuide": ".agents/templates/UI_GUIDE_TEMPLATE.md"
+  },
+  "projectSkills": {
+    "planStart": ".codex/project-skills/plan-start.md",
+    "codingStart": ".codex/project-skills/coding-start.md"
+  },
+  "recommendedArtifacts": [
+    "docs/requirement.md",
+    "docs/PRD.md",
+    "docs/ARCHITECTURE.md",
+    "docs/ADR.md",
+    "docs/UI_GUIDE.md",
+    ".codex/artifacts/implementation-plan.md",
+    ".codex/artifacts/task-board.md",
+    ".codex/artifacts/walkthrough.md",
+    "docs/README.md"
+  ],
+  "verificationPolicy": {
+    "principle": "Run only commands that actually exist in the target repository.",
+    "commonChecks": [
+      "npm run lint",
+      "npm run build",
+      "npm run test"
+    ],
+    "fallback": "If automated checks are unavailable, leave manual verification steps."
+  },
+  "safetyPolicy": {
+    "avoidWithoutExplicitUserRequest": [
+      "rm -rf",
+      "git push --force",
+      "git reset --hard",
+      "destructive database drops"
+    ]
+  }
+}
