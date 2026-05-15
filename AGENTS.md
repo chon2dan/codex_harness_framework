@@ -4,6 +4,7 @@
 
 ## 운영 원칙
 - 요구사항이 모호하면 바로 코드를 쓰지 말고 `requirements/input.txt`를 기준으로 누락과 가정을 먼저 정리한다.
+- `requirements/input.txt`는 사용자 원문 보관 파일이다. 사용자가 명시적으로 요청하지 않는 한 수정하거나 요약본으로 덮어쓰지 않는다.
 - 문서 작업과 구현 작업을 분리하되, 사용자가 빠른 프로토타입을 원하면 최소 문서 세트만 만들고 바로 구현으로 넘어간다.
 - 변경은 작은 단위로 진행하고, 각 단계에서 무엇을 바꿨는지 Codex commentary 업데이트로 짧게 공유한다.
 - 테스트, 빌드, 린트는 "프로젝트에 실제로 존재하는 명령"만 실행한다. 존재하지 않는 명령을 하네스가 강제하지 않는다.
@@ -15,6 +16,11 @@
 - `.codex/project-skills/`: 프로젝트 로컬 명령 프리셋 문서
 - `.codex/settings.json`: 하네스 메타데이터와 권장 검증 규칙
 - `.codex/artifacts/`: Codex에서 지속 보관할 작업 문서
+
+## 로컬 프리셋 호출
+- `plan start`: `.codex/project-skills/plan-start.md`를 읽고 기획 문서와 구현 계획을 만든다.
+- `coding start`: `.codex/project-skills/coding-start.md`를 읽고 작업 보드, 구현, 검증, 회고를 진행한다.
+- `session handoff`: 새 세션이나 계정 전환 전 `.codex/artifacts/session-handoff.md`를 최신 상태로 맞춘다.
 
 ## 권장 산출물
 프로젝트 성격에 따라 아래 문서를 선택적으로 생성하거나 갱신한다.
@@ -74,6 +80,7 @@
 
 ## Phase 3. Wrap-up
 - `.codex/artifacts/walkthrough.md`에 핵심 결정, 변경 범위, 검증 결과, 남은 리스크를 요약한다.
+- 중요한 결정이나 다음 작업이 바뀌었다면 `.codex/artifacts/session-handoff.md`도 갱신한다.
 - 실행 또는 운영 방법이 바뀌었다면 `docs/README.md`를 갱신한다.
 - 최종 응답에는 사용자 관점에서 중요한 변경점과 검증 상태만 간결하게 요약한다.
 

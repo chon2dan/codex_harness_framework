@@ -5,6 +5,9 @@
   "inputs": {
     "requirements": "requirements/input.txt"
   },
+  "protectedFiles": [
+    "requirements/input.txt"
+  ],
   "templates": {
     "prd": ".agents/templates/PRD_TEMPLATE.md",
     "architecture": ".agents/templates/ARCHITECTURE_TEMPLATE.md",
@@ -15,6 +18,11 @@
     "planStart": ".codex/project-skills/plan-start.md",
     "codingStart": ".codex/project-skills/coding-start.md"
   },
+  "projectCommands": {
+    "plan start": ".codex/project-skills/plan-start.md",
+    "coding start": ".codex/project-skills/coding-start.md",
+    "session handoff": ".codex/artifacts/session-handoff.md"
+  },
   "recommendedArtifacts": [
     "docs/requirement.md",
     "docs/PRD.md",
@@ -24,6 +32,7 @@
     ".codex/artifacts/implementation-plan.md",
     ".codex/artifacts/task-board.md",
     ".codex/artifacts/walkthrough.md",
+    ".codex/artifacts/session-handoff.md",
     "docs/README.md"
   ],
   "verificationPolicy": {

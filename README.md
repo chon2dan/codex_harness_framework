@@ -16,6 +16,19 @@ Codex 앱에서 새 프로젝트를 시작할 때 바로 복제해서 쓸 수 �
 3. 계획이 승인되면 `coding start`라고 말하고 `.codex/project-skills/coding-start.md` 기준으로 `.codex/artifacts/task-board.md`를 갱신하며 구현한다.
 4. 작업이 끝나면 `.codex/artifacts/walkthrough.md`와 `docs/README.md`를 정리한다.
 
+## 자주 쓰는 프롬프트
+```text
+AGENTS.md와 .codex/artifacts/session-handoff.md를 읽고 현재 상태를 파악해줘.
+```
+
+```text
+plan start로 진행해줘. requirements/input.txt 원문은 수정하지 마.
+```
+
+```text
+coding start로 진행해줘. 구현 후 가능한 검증까지 하고 walkthrough를 갱신해줘.
+```
+
 ## 기본 산출물 예시
 - `docs/requirement.md`
 - `docs/PRD.md`
@@ -25,6 +38,18 @@ Codex 앱에서 새 프로젝트를 시작할 때 바로 복제해서 쓸 수 �
 - `.codex/artifacts/implementation-plan.md`
 - `.codex/artifacts/task-board.md`
 - `.codex/artifacts/walkthrough.md`
+
+## 기본 구조
+```text
+.
+├── AGENTS.md
+├── README.md
+├── .agents/templates/
+├── .codex/project-skills/
+├── .codex/artifacts/
+├── .codex/settings.json
+└── requirements/input.txt
+```
 
 ## 메모
 - `.codex/settings.json`은 하네스 메타데이터 파일이다. 프로젝트마다 검증 명령과 문서 경로를 조정해서 쓰면 된다.
